@@ -97,9 +97,6 @@ int main() {
 - ✅ 수렴 속도 분석
 - ✅ CMake 빌드 시스템
 
-## 📝 라이선스
-
-MIT License
 
 ## 🤝 기여
 
