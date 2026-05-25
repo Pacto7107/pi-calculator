@@ -1,3 +1,5 @@
+> use github copilot
+
 # π Calculator 🥧
 
 다양한 알고리즘으로 원주율(π)을 계산하는 C++ 프로젝트입니다.
